@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: Docker-Model-Example
+
+  # AI model configuration
+  ai:
+    openai:
+      api-key: docker
+      base-url: http://localhost:12434/engines/llama.cpp/v1
+      chat:
+        options:
+          model: smollm2:135M-Q4_K_M
+
