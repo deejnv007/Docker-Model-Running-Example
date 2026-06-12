@@ -37,6 +37,13 @@ spring:
       embedding:
         enabled: false
 
+
+
+app:
+  weather:
+    api-key: e88485a1df764c5da14101951261206
+
+
 logging:
   level:
     org.springframework:
