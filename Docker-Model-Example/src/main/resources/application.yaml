@@ -3,11 +3,47 @@ spring:
     name: Docker-Model-Example
 
   # AI model configuration
+#  ai:
+#    openai:
+#      api-key: docker
+#      base-url: http://localhost:12434/engines/llama.cpp/v1
+#      chat:
+#        options:
+#          model: smollm2:135M-Q4_K_M
+
+#  ai:
+#    openai:
+#      api-key: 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
+#      base-url: https://openrouter.ai/api    # ✅ OpenRouter for BOTH chat and embedding
+#      chat:
+#        #        client:
+#        #          enabled: false
+#        options:
+#          model: meta-llama/llama-3.3-70b-instruct  # ✅ OpenRouter model format
+#          temperature: 0.6
+#          max-tokens: 400
+#      embedding:
+#        enabled: false                        # ✅ disable auto-config, use custom bean
+
   ai:
     openai:
-      api-key: docker
-      base-url: http://localhost:12434/engines/llama.cpp/v1
+      api-key: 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
+      base-url: https://api.groq.com/openai/v1
       chat:
         options:
-          model: smollm2:135M-Q4_K_M
+          model: llama-3.3-70b-versatile
+          temperature: 0.6
+          max-tokens: 400
+      embedding:
+        enabled: false
 
+logging:
+  level:
+    org.springframework:
+#      JDBC:
+#        datasource:
+#          init: DEBUG
+      ai:
+        chat:
+          client:
+            advisor: DEBUG
